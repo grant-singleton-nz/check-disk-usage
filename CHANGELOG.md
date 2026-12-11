@@ -5,6 +5,11 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic
 Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [0.9.2] - 2026-12-11
+
+### Changed
+- Migrated from `github.com/sensu-community/sensu-plugin-sdk` and `github.com/sensu/sensu-go/{types,api/core/v2}` to `github.com/sensu/sensu-plugin-sdk` v0.19.0 and `github.com/sensu/core/v2`
+
 ## [0.9.1] - 2026-12-11
 
 ### Changed
