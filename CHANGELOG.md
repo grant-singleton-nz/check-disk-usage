@@ -5,6 +5,20 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic
 Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [0.9.1] - 2026-12-11
+
+### Changed
+- Updated Go to 1.27.4 and refreshed dependencies
+- Updated Go module path to `github.com/grant-singleton-nz/check-disk-usage`
+- Merged upstream GitHub Actions workflow updates (`actions/checkout` v7, `actions/setup-go` v7)
+
+## [0.9.0] - 2026-08-21
+
+### Added
+- Use `zpool` capacity instead of `statvfs` for ZFS mountpoints (with `--disable-zfs-pool-capacity` flag)
+- Added `disk.dataset_used_bytes` metric for ZFS mountpoints
+- Documented ZFS behavior and `--disable-zfs-pool-capacity` in README
+
 ## [0.8.6] - 2026-06-03
 
 ### Added
